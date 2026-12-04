@@ -8,7 +8,7 @@ import { experiences } from "@/data/experiences";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Experience() {
-  const [activeId, setActiveId] = useState<number | null>(1);
+  const [activeId, setActiveId] = useState<number | null>(0);
 
   const { language } = useLanguage();
 
@@ -17,6 +17,60 @@ export default function Experience() {
   const toggleExperience = (id: number) => {
     setActiveId(activeId === id ? null : id);
   };
+
+  // Pengalaman Admin Social Media
+  const latestExperience = {
+    id: 0,
+
+    periodId: "November 2026 - Sekarang",
+    periodEn: "November 2026 - Present",
+
+    titleId: "Admin Social Media",
+    titleEn: "Social Media Administrator",
+
+    companyId: "PT Gabe Jai Pro",
+    companyEn: "PT Gabe Jai Pro",
+
+    locationId: "Bandar Lampung, Lampung",
+    locationEn: "Bandar Lampung, Lampung",
+
+    descriptionId:
+      "Bertanggung jawab mengelola aktivitas media sosial perusahaan, membuat materi promosi perumahan subsidi, memantau performa konten, mengelola interaksi dengan calon konsumen, serta menyusun laporan aktivitas dan evaluasi kinerja mingguan berdasarkan KPI.",
+
+    descriptionEn:
+      "Responsible for managing the company's social media activities, creating subsidized housing promotional materials, monitoring content performance, managing interactions with potential customers, and preparing weekly activity reports and performance evaluations based on KPI.",
+
+    responsibilitiesId: [
+      "Membuat flyer promosi perumahan subsidi menggunakan Canva.",
+      "Membuat materi flyer iklan promosi secara rutin setiap minggu.",
+      "Mengunggah dan mengelola konten promosi melalui Instagram, Facebook, dan TikTok.",
+      "Mempublikasikan konten Instagram Feed dan Reels.",
+      "Memposting iklan properti melalui Facebook Marketplace dan Facebook Beranda.",
+      "Membagikan materi promosi ke grup Facebook yang relevan.",
+      "Memantau performa media sosial dan menganalisis perkembangan Insight.",
+      "Menganalisis jumlah DM, interaksi, dan leads yang masuk dari calon konsumen.",
+      "Mencatat dan merekap data leads calon konsumen.",
+      "Membalas komentar, DM, dan pesan melalui Facebook Messenger.",
+      "Membuat laporan aktivitas dan evaluasi kinerja mingguan berdasarkan KPI.",
+    ],
+
+    responsibilitiesEn: [
+      "Designing subsidized housing promotional flyers using Canva.",
+      "Creating promotional advertising materials on a weekly basis.",
+      "Uploading and managing promotional content across Instagram, Facebook, and TikTok.",
+      "Publishing Instagram Feed and Reels content.",
+      "Posting property advertisements on Facebook Marketplace and Facebook Feed.",
+      "Sharing promotional materials in relevant Facebook groups.",
+      "Monitoring social media performance and analyzing platform insights.",
+      "Analyzing incoming direct messages, engagement, and potential customer leads.",
+      "Recording and maintaining potential customer lead data.",
+      "Responding to comments, direct messages, and Facebook Messenger inquiries.",
+      "Preparing weekly activity reports and performance evaluations based on KPI.",
+    ],
+  };
+
+  // Gabungkan pengalaman baru dengan seluruh pengalaman sebelumnya
+  const allExperiences = [latestExperience, ...experiences];
 
   return (
     <section
@@ -58,7 +112,7 @@ export default function Experience() {
           <div className="absolute left-[11px] top-0 hidden h-full w-px bg-slate-200 md:block dark:bg-[#1e334f]" />
 
           <div className="space-y-8">
-            {experiences.map((experience, index) => {
+            {allExperiences.map((experience, index) => {
               const isActive = activeId === experience.id;
 
               const period = isEnglish
