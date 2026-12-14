@@ -340,7 +340,7 @@ export default function Hero() {
                 dark:hover:bg-[#4169ed]
               "
             >
-              {isEnglish ? "Explore My Projects" : "Jelajahi karya saya"}
+              {isEnglish ? "Explore My Projects" : "Lihat Proyek Saya"}
 
               <ArrowDown
                 size={18}
@@ -349,7 +349,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/cv/Curriculum Vitae (CV).pdf"
+              href="/cv/Curriculum Vitae_M. Romza Zikrian.pdf"
               download
               className="
                 inline-flex

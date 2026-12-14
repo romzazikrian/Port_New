@@ -22,6 +22,56 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    id: 4,
+
+    periodId: "Agustus 2026 — Desember 2026",
+    periodEn: "August 2026 — December 2026",
+
+    titleId: "Admin Social Media",
+    titleEn: "Social Media Administrator",
+
+    companyId: "PT Gabe Jai Pro",
+    companyEn: "PT Gabe Jai Pro",
+
+    locationId: "Sukarame, Bandar Lampung, Lampung",
+    locationEn: "Sukarame, Bandar Lampung, Lampung",
+
+    descriptionId:
+      "Bertanggung jawab mengelola aktivitas media sosial perusahaan, membuat materi promosi perumahan subsidi, memantau performa konten, mengelola interaksi dengan calon konsumen, serta menyusun laporan aktivitas dan evaluasi kinerja mingguan berdasarkan KPI.",
+
+    descriptionEn:
+      "Responsible for managing company social media activities, creating subsidized housing promotional materials, monitoring content performance, managing interactions with potential customers, and preparing weekly activity reports and KPI-based performance evaluations.",
+
+    responsibilitiesId: [
+      "Membuat flyer promosi perumahan subsidi menggunakan Canva.",
+      "Membuat materi flyer iklan promosi secara rutin setiap minggu.",
+      "Mengunggah dan mengelola konten promosi melalui Instagram, Facebook, dan TikTok.",
+      "Mempublikasikan konten Instagram Feed dan Reels.",
+      "Memposting iklan properti melalui Facebook Marketplace dan Facebook Beranda.",
+      "Membagikan materi promosi ke grup Facebook yang relevan.",
+      "Memantau performa media sosial dan menganalisis perkembangan Insight.",
+      "Menganalisis jumlah DM, interaksi, dan leads yang masuk dari calon konsumen.",
+      "Mencatat dan merekap data leads calon konsumen.",
+      "Membalas komentar, DM, dan pesan melalui Facebook Messenger.",
+      "Membuat laporan aktivitas dan evaluasi kinerja mingguan berdasarkan KPI.",
+    ],
+
+    responsibilitiesEn: [
+      "Created subsidized housing promotional flyers using Canva.",
+      "Produced promotional advertising flyer materials on a weekly basis.",
+      "Uploaded and managed promotional content across Instagram, Facebook, and TikTok.",
+      "Published Instagram Feed and Reels content.",
+      "Posted property advertisements through Facebook Marketplace and Facebook Feed.",
+      "Shared promotional materials in relevant Facebook groups.",
+      "Monitored social media performance and analyzed Insights.",
+      "Analyzed incoming direct messages, interactions, and leads from potential customers.",
+      "Recorded and organized potential customer lead data.",
+      "Responded to comments, direct messages, and inquiries through Facebook Messenger.",
+      "Prepared weekly activity reports and KPI-based performance evaluations.",
+    ],
+  },
+
+  {
     id: 1,
 
     periodId: "Desember 2025 — Juni 2026",
@@ -33,8 +83,8 @@ export const experiences: Experience[] = [
     companyId: "Program Magang HUB Kemenaker Batch 3 — PKBI Lampung",
     companyEn: "HUB Internship Program Batch 3 — PKBI Lampung",
 
-    locationId: "Bandar Lampung",
-    locationEn: "Bandar Lampung",
+    locationId: "Teluk Betung Utara, Bandar Lampung, Lampung",
+    locationEn: "Teluk Betung Utara, Bandar Lampung, Lampung",
 
     descriptionId:
       "Bertanggung jawab dalam pengelolaan website, CMS, keamanan, monitoring, backup, optimasi, serta dukungan teknis untuk kebutuhan organisasi.",
